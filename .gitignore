@@ -1,0 +1,4 @@
+# The log and product folders stay private; only products/_example/ is public.
+log.csv
+products/*
+!products/_example/
